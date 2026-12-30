@@ -6,9 +6,25 @@
 
 [English version](README.en.md)
 
+> **También de CXB:** [X-PLAYER PC](https://github.com/cxbxcore/X-Player) · [X WAVEFORM](https://github.com/cxbxcore/X-WAVEFORM)
+
 **Reproductor de audio local, simple y ligero para móvil, con waveform estilo Serato, BPM, key y visualizadores en tiempo real.** La versión instalable hoy es la de Android; además, el código del port para iPhone/iOS ya está en este mismo repositorio, en la carpeta [`ios/`](ios/), como paquete Swift en desarrollo (ver [ios/README.md](ios/README.md)). Todavía no es una app de iOS instalable.
 
 Soy músico, no programador. No sé programar y no tenía recursos para pagar a un desarrollador, así que hice este programa con inteligencia artificial, como pude, a partir de una idea que tenía desde hace mucho tiempo: no quería abrir MiniMeters, Serato y OBS solo para grabar el espectro de una canción. Lo que más me importaba era reconstruir la waveform al estilo Serato, y ese es el corazón de X-PLAYER. El resto —el estilo Rekordbox, los meters tipo MiniMeters y el Mega Osciloscopio— es un plus. Los meters son genéricos: funcionan, pero no son una copia exacta de nada. Es código abierto porque así debe ser. Úsalo, mejóralo, hazlo tuyo.
+
+
+## Capturas y demo
+
+<p align="center">
+  <img src="assets/screenshots/x-player-android-screenshot.jpg" alt="X-PLAYER Android reproduciendo 6 FEET DEEP, key 10B, 70 BPM, paneles completos" width="320">
+  <img src="assets/screenshots/x-player-android-reproductor.png" alt="X-PLAYER Android, reproductor con waveform rojo y rosa, 9B, 128 BPM" width="320">
+  <img src="assets/screenshots/x-player-android-analisis.png" alt="X-PLAYER Android tras el análisis, 7B, 129 BPM" width="320">
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/x-player-android-demo.gif" alt="Demo animada de X-PLAYER Android cambiando zoom y color del waveform" width="320">
+  <img src="assets/screenshots/x-player-android-analisis.gif" alt="Demo animada del análisis de pista en X-PLAYER Android" width="320">
+</p>
 
 ## ¿Qué es X-PLAYER-Mobile?
 

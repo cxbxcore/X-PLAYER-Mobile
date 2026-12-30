@@ -6,9 +6,25 @@
 
 [Versión en español](README.md)
 
+> **Also by CXB:** [X-PLAYER PC](https://github.com/cxbxcore/X-Player) · [X WAVEFORM](https://github.com/cxbxcore/X-WAVEFORM)
+
 **A simple, lightweight local audio player for mobile, with a Serato-style waveform, BPM, key and real-time visualizers.** The installable version today is the Android one; in addition, the code for the iPhone/iOS port is already in this same repository, in the [`ios/`](ios/) folder, as a Swift package in development (see [ios/README.md](ios/README.md)). It is not an installable iOS app yet.
 
 I am a musician, not a programmer. I don't know how to program and I didn't have the resources to pay a developer, so I made this program with artificial intelligence, as best I could, from an idea I had had for a long time: I didn't want to open MiniMeters, Serato and OBS just to record the spectrum of a song. What mattered most to me was reconstructing the waveform in Serato style, and that is the heart of X-PLAYER. The rest — the Rekordbox style, the MiniMeters-style meters and the Mega Oscilloscope — is a plus. The meters are generic: they work, but they are not an exact copy of anything. It is open source because that is how it should be. Use it, improve it, make it yours.
+
+
+## Screenshots and demo
+
+<p align="center">
+  <img src="assets/screenshots/x-player-android-screenshot.jpg" alt="X-PLAYER Android playing 6 FEET DEEP, key 10B, 70 BPM, full panels" width="320">
+  <img src="assets/screenshots/x-player-android-reproductor.png" alt="X-PLAYER Android player with red and pink waveform, 9B, 128 BPM" width="320">
+  <img src="assets/screenshots/x-player-android-analisis.png" alt="X-PLAYER Android after analysis, 7B, 129 BPM" width="320">
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/x-player-android-demo.gif" alt="Animated demo of X-PLAYER Android switching waveform zoom and color" width="320">
+  <img src="assets/screenshots/x-player-android-analisis.gif" alt="Animated demo of track analysis in X-PLAYER Android" width="320">
+</p>
 
 ## What is X-PLAYER-Mobile?
 
